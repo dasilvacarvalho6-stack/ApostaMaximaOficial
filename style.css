@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: #fff;
+}
+header, footer {
+  background: #b40000;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+nav button {
+  background: #fff;
+  color: #b40000;
+  padding: 0.5rem 1rem;
+  border: none;
+  margin-top: 0.5rem;
+}
+#sidebar {
+  background: #222;
+  padding: 1rem;
+  float: left;
+  width: 15%;
+  height: 100vh;
+}
+#sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+#sidebar li {
+  margin: 10px 0;
+  cursor: pointer;
+  color: #f00;
+}
+main {
+  margin-left: 17%;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+#jogos-container {
+  width: 60%;
+}
+#boletim {
+  width: 30%;
+  background: #333;
+  padding: 1rem;
+  border-radius: 8px;
+}
